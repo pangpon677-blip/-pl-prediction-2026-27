@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ทำนายอันดับ | PL Predict</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="dot"></span><span>PL PREDICT</span></a><span class="season">2026 / 27</span></header>
+<main class="form-page">
+<div class="page-head"><div class="eyebrow">YOUR PREDICTION</div><h1>จัดอันดับพรีเมียร์ลีก</h1><p>กรอกข้อมูลของคุณ แล้วเลือกทีมให้ครบตั้งแต่ 1 ถึง 20 โดยห้ามเลือกทีมซ้ำ</p></div>
+<form id="predictionForm">
+<section class="panel">
+<h2>เกี่ยวกับคุณ</h2>
+<div class="grid2">
+<label>ชื่อจริง<input id="realName" required placeholder="เช่น วรากร"></label>
+<label>ชื่อเล่น / ฉายา<input id="nickname" required placeholder="เช่น พี่เต้"></label>
+</div>
+<label>ทีมที่เชียร์<select id="supportedTeam" required><option value="">เลือกทีมที่เชียร์</option></select></label>
+</section>
+<section class="panel">
+<div class="rank-title"><div><h2>อันดับที่คุณคาดการณ์</h2><p>เลือกทีมให้ครบทุกอันดับ</p></div><span id="counter">0 / 20</span></div>
+<div id="rankList" class="rank-list"></div>
+</section>
+<button class="primary-btn full" type="submit">ส่งคำทำนาย <span>→</span></button>
+<div id="error" class="error" role="alert"></div>
+</form>
+</main>
+<script src="app.js"></script>
+</body></html>

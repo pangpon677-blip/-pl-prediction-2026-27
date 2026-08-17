@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | PL Predict</title><link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+<header class="topbar"><a class="brand" href="index.html"><span class="dot"></span><span>PL PREDICT / ADMIN</span></a><span class="season">2026 / 27</span></header>
+<main class="admin-page">
+<section id="loginBox" class="login panel">
+<div class="eyebrow">PRIVATE AREA</div><h1>Admin Login</h1><p>สำหรับผู้ดูแลระบบเท่านั้น</p>
+<input id="adminUser" placeholder="Username" autocomplete="username"><input id="adminPass" type="password" placeholder="Password" autocomplete="current-password">
+<button class="primary-btn full" id="loginBtn">เข้าสู่ระบบ</button><div id="loginError" class="error"></div>
+</section>
+<section id="dashboard" hidden>
+<div class="page-head"><div class="eyebrow">DASHBOARD</div><h1>ข้อมูลการทำนาย</h1><p>ดูข้อมูลจาก Google Sheets และเปิดเผย Accuracy เมื่อพร้อม</p></div>
+<div class="stats"><div class="stat"><span>ทั้งหมด</span><b id="totalCount">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">ซ่อนอยู่</b></div><div class="stat"><span>สถานะ</span><b>LIVE</b></div></div>
+<div class="toolbar"><button class="secondary-btn" id="showAccuracy">แสดงเปอร์เซ็นต์ความแม่นยำ</button><button class="secondary-btn" id="refreshBtn">รีเฟรชข้อมูล</button></div>
+<div class="panel table-wrap"><table><thead><tr><th>#</th><th>ชื่อจริง</th><th>ชื่อเล่น</th><th>ทีมที่เชียร์</th><th>เวลาส่ง</th><th>อันดับ 1</th><th>อันดับ 2</th><th>อันดับ 3</th></tr></thead><tbody id="tableBody"></tbody></table></div>
+<p class="hint">ค่าเริ่มต้นของระบบเป็น Demo mode จนกว่าจะใส่ Google Apps Script Web App URL ใน app.js</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>
