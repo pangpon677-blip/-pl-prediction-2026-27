@@ -1,6 +1,6 @@
 const TEAMS = ["Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton & Hove Albion", "Chelsea", "Crystal Palace", "Everton", "Fulham", "Leeds United", "Liverpool", "Manchester City", "Manchester United", "Newcastle United", "Nottingham Forest", "Sunderland", "Tottenham Hotspur", "Coventry City", "Ipswich Town", "Hull City"];
 const DEMO_KEY='pl_prediction_demo_data';
-const APPS_SCRIPT_URL=''; // ใส่ Google Apps Script Web App URL ตรงนี้เมื่อพร้อม
+const APPS_SCRIPT_URL='https://script.google.com/macros/s/AKfycbwWEZZ_VBYdArFYctZSKVf1u-JIPEt6ePzEaiInmNBARRyAG_1QQoZtviLQUCYU8vt-5w/exec'; // ใส่ Google Apps Script Web App URL ตรงนี้เมื่อพร้อม
 
 function teamOptions(allowBlank=true){
   return (allowBlank?'<option value="">เลือกทีม</option>':'')+TEAMS.map(t=>`<option value="${t}">${t}</option>`).join('');
